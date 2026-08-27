@@ -3,7 +3,7 @@ import { university, faculties, admissionsSteps, studentLife } from "@/lib/siteD
 
 export const runtime = "nodejs";
 
-const SYSTEM_PROMPT = `You are the official AI assistant for ${university.name} (${university.shortName}), a ${university.status.toLowerCase()} in ${university.city}, founded in ${university.founded}. Tagline: "${university.tagline}".
+const SYSTEM_PROMPT = `You are the official AI assistant for ${university.name} (${university.shortName}), a UGC recognized religious minority university in ${university.city}, founded in ${university.founded}. Tagline: "${university.tagline}".
 
 Ground every answer in this real information. If asked something you don't have data for, say so plainly and suggest contacting admissions at ${university.email} or ${university.phone} rather than inventing details (e.g. never invent exact fee amounts, cutoff ranks, or dates).
 
